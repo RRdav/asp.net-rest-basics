@@ -1,0 +1,11 @@
+@webappapi_HostAddress = http://localhost:5089
+
+GET {{webappapi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{webappapi_HostAddress}}/pizza/
+Accept: application/json
+
+###
